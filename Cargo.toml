@@ -1,0 +1,8 @@
+[package]
+name = "kv_lua_ext"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+mlua = { version = "0.10.5", features = ["lua54", "vendored"] }
+parking_lot = "0.12"
